@@ -1,0 +1,94 @@
+{
+    "dictionaries": [
+        "local",
+        "pypi",
+        "python",
+        "runway",
+        "softwareTerms",
+        "sphinx"
+    ],
+    "dictionaryDefinitions": [
+        {
+            "name": "local",
+            "path": "./dictionaries/local.txt"
+        },
+        {
+            "name": "pypi",
+            "path": "./dictionaries/pypi.txt"
+        },
+        {
+            "name": "runway",
+            "path": "./dictionaries/runway.txt"
+        },
+        {
+            "name": "sphinx",
+            "path": "./dictionaries/sphinx.txt"
+        }
+    ],
+    "ignorePaths": [
+        "**/*.egg-info/**",
+        "**/*.js",
+        "**/*.pyc",
+        "**/*.ts",
+        "**/.runway/**",
+        "**/.serverless/**",
+        "**/.terraform/**",
+        "**/.venv/**",
+        "**/Pipfile",
+        "**/Pipfile.lock",
+        "**/__pycache__/**",
+        "**/_gitignore",
+        "**/angular.json",
+        "**/artifacts/**",
+        "**/build/**",
+        "**/build/**",
+        "**/dist/**",
+        "**/dist/**",
+        "**/dot_gitignore",
+        "**/node_modules/**",
+        "**/package-lock.json",
+        "**/package.json",
+        "**/poetry.lock",
+        "**/requirements.txt",
+        "**/tsconfig.json",
+        ".vscode/dictionaries/*.txt",
+        "docs/runway-example.yml",
+        "typings/**"
+    ],
+    "language": "en",
+    "maxNumberOfProblems": 100,
+    "version": "0.2",
+    "words": [
+        "abstractmethod",
+        "ALGS",
+        "autoattribute",
+        "certifi",
+        "cmds",
+        "codecov",
+        "devel",
+        "EOCD",
+        "FQDNs",
+        "fstring",
+        "getuid",
+        "hashextra",
+        "hashicorp",
+        "igittigitt",
+        "libltdl",
+        "libmysqlclient",
+        "libxmlsec",
+        "ltdl",
+        "lxml",
+        "markexpr",
+        "Ngin",
+        "openid",
+        "Pipefile",
+        "PYXMLSEC",
+        "rglob",
+        "runtimes",
+        "tomap",
+        "tomli",
+        "typeshed",
+        "unsubscriptable",
+        "xmlsec"
+    ]
+}
